@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LuxeVista Resort</string>
+    <string name="company_logo_description">Company Logo</string>
+    <string name="welcome_message">Welcome to LuxeVista Resort</string>
+    <string name="get_started_button_text">Get Started</string>
+    <string name="channel_name">Luxe Vista Resort Notifications</string>
+    <string name="channel_description">Notifications for LuxeVista Resort promotions and updates</string>
+</resources>

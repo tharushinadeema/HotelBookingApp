@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Service Title (Dark Theme) -->
+        <TextView
+            android:id="@+id/textViewServiceNameDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Service Name"
+            android:textColor="#FFFFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- Image with Card Effect -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp"
+            android:background="#FF333333"
+            android:outlineProvider="bounds">
+
+            <ImageView
+                android:id="@+id/imageViewServiceDetails"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_launcher_background" />
+        </FrameLayout>
+
+        <!-- Info Section (Dark Theme) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="#FF1A1A1A">
+
+            <TextView
+                android:id="@+id/textViewServicePriceDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Price: $50"
+                android:textColor="#FFBB86FC"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textViewServiceAvailabilityDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Availability: Daily 9 AM - 6 PM"
+                android:textColor="#FFAAAAAA"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textViewServiceDurationDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Duration: 60 minutes"
+                android:textColor="#FFAAAAAA"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Description (Dark Theme) -->
+        <TextView
+            android:id="@+id/textViewServiceDescriptionDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:lineSpacingMultiplier="1.2"
+            android:text="Service description goes here..."
+            android:textColor="#FFCCCCCC"
+            android:textSize="15sp" />
+
+        <!-- Date Picker (Dark Theme) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📅 Date:"
+                android:textColor="#FFAAAAAA"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textViewSelectedDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingLeft="8dp"
+                android:text="Not selected"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/buttonPickDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:text="Change"
+                android:textAllCaps="false"
+                android:textColor="#FFBB86FC" />
+        </LinearLayout>
+
+        <!-- Time Picker (Dark Theme) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⏰ Time:"
+                android:textColor="#FFAAAAAA"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textViewSelectedTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingLeft="8dp"
+                android:text="Not selected"
+                android:textColor="#FFFFFFFF"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/buttonPickTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:text="Change"
+                android:textAllCaps="false"
+                android:textColor="#FFBB86FC" />
+        </LinearLayout>
+
+        <!-- Book Button (Dark Theme) -->
+        <Button
+            android:id="@+id/buttonBookService"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/rounded_blue_button"
+            android:elevation="2dp"
+            android:text="BOOK SERVICE NOW"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFFFF"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

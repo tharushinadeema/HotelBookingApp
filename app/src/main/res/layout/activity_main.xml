@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:openDrawer="start">
+
+    <!-- Background Image with 25% reduced intensity -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mainbg"
+            android:alpha="0.75"
+            android:contentDescription="Background" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="24dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Centered Logo at the top -->
+                <ImageView
+                    android:id="@+id/imageViewTopProfile"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/circle_border_logo"
+                    android:clipToOutline="true"
+                    android:padding="4dp"
+                    android:src="@drawable/logo" />
+
+                <!-- Welcome message below the logo -->
+                <TextView
+                    android:id="@+id/textViewWelcomeTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/imageViewTopProfile"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:text="Welcome to LuxeVista Resort!"
+                    android:textColor="#000000"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/textViewLoggedInEmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/textViewWelcomeTitle"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="24dp"
+                    android:textColor="#000000"
+                    android:textSize="18sp" />
+
+                <!-- New Buttons Required by MainActivity -->
+                <Button
+                    android:id="@+id/buttonProfile"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Profile"
+                    android:layout_below="@id/textViewLoggedInEmail"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="#42A5F5"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/buttonViewRooms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="View Rooms"
+                    android:layout_below="@id/buttonProfile"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#42A5F5"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/buttonViewServices"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="View Services"
+                    android:layout_below="@id/buttonViewRooms"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#42A5F5"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:id="@+id/buttonMyBookings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="My Bookings"
+                    android:layout_below="@id/buttonViewServices"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#42A5F5"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Special Promotions Card -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardSpecialPromotions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/buttonMyBookings"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp"
+                    android:backgroundTint="#FFFFFF">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="16dp"
+                        android:text="🌟 Special Promotion: 15% Off Spa Packages This Week!"
+                        android:textColor="#000000"
+                        android:textStyle="bold"
+                        android:textSize="16sp" />
+                </androidx.cardview.widget.CardView>
+
+                <!-- Hotel Exclusive Offers Card -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardExclusiveOffers"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/cardSpecialPromotions"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp"
+                    android:backgroundTint="#FFFFFF">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="16dp"
+                        android:text="💼 LuxeVista Exclusive: Book 3 Nights, Get 1 Free Beach Tour!"
+                        android:textColor="#000000"
+                        android:textStyle="bold"
+                        android:textSize="16sp" />
+                </androidx.cardview.widget.CardView>
+
+            </RelativeLayout>
+        </ScrollView>
+    </FrameLayout>
+
+    <!-- Navigation Drawer -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        app:menu="@menu/drawer_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>
